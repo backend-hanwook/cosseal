@@ -408,11 +408,15 @@ a:focus-visible, .btn:focus-visible, .nav-toggle:focus-visible, .to-top:focus-vi
 }
 .logo-wall img {
   max-height: 56px; max-width: 100%; width: auto; object-fit: contain;
+}
+.logo-wall img, .brand-text {
   filter: grayscale(1); opacity: .62;
   transition: filter .35s var(--ease), opacity .35s var(--ease);
 }
+/* 로고 이미지 대신 브랜드 색 텍스트로 표기 (NOK) */
+.brand-text { font-size: 2rem; font-weight: 800; letter-spacing: .04em; line-height: 1; color: #000078; }
 .logo-wall li:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: transparent; }
-.logo-wall li:hover img { filter: grayscale(0); opacity: 1; }
+.logo-wall li:hover :is(img, .brand-text) { filter: grayscale(0); opacity: 1; }
 .logo-note { margin-top: 18px; font-size: .95rem; color: var(--muted); }
 
 /* download catalog */
